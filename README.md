@@ -1,6 +1,7 @@
 # 🚗 Used Car Price Predictor
 
 A Streamlit web app that estimates the resale price (₹) of a used car in India from its details, powered by a scikit-learn pipeline trained on ~2,000 real listings.
+
 🔗 Live demo: https://car-price-9u4tgeo5bke7zazhbatbae.streamlit.app/
 
 > Dark theme: `#000000` black · `#830000` maroon · `#BC0202` dark red · `#FF0000` red
